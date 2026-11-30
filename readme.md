@@ -1,8 +1,8 @@
 # What is the purpose of this project
 Firstly, I have built a vpython simulation for my projectile using the formula:
-$$
-s = ut + \frac{1}{2}at^2
-$$
+```math
+s = ut \(+ \frac{1}{2}at^2\)
+```
 Where this runs for both the x component and the y component creating the projectile action.
 
 - However, that only represents one part of the project.
